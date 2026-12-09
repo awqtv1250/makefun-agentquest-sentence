@@ -1,0 +1,1 @@
+Add a visible 7-day streak counter to every AgentQuest profile that mints a Streak Keeper badge after seven consecutive daily check-ins, so each check-in moves the badge closer and a missed day resets the streak.
